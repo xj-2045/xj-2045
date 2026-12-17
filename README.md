@@ -34,12 +34,13 @@ What I have read and watched, and the ideas behind it.
 </td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://fitness-tracker-xj.vercel.app"><img src="img/fitness.jpg" alt="Training Log dashboard" width="100%"></a></td>
+<td width="40%" valign="top"><a href="https://fitness-tracker-xj.vercel.app"><img src="img/fitness.jpg" alt="Training Log dashboard" width="100%"></a><br><a href="https://griddle-kitchen.vercel.app"><img src="img/griddle-kitchen.jpg" alt="Griddle Kitchen prep steps and cook timeline" width="100%"></a></td>
 <td width="60%" valign="top">
-<b>Fitness</b><br>
-My lifts and race training, read live from my workout log.
+<b>Fitness and cooking</b><br>
+How I train, and what I cook on the weekend.
 <ul>
-<li><b>Training Log</b> · <a href="https://fitness-tracker-xj.vercel.app">live</a>: strength progress, weekly frequency, muscle balance and race readiness.</li>
+<li><b>Training Log</b> · <a href="https://fitness-tracker-xj.vercel.app">live</a>: my lifts and race training, read live from my workout log. Strength progress, weekly frequency, muscle balance and race readiness.</li>
+<li><b><a href="https://github.com/xj-2045/griddle-kitchen">Griddle Kitchen</a></b> · <a href="https://griddle-kitchen.vercel.app">live</a>: four recipes for a flat-top griddle. Each has a shopping list, a prep plan, a cook timeline and step timers.</li>
 </ul>
 </td>
 </tr>
